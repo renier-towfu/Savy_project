@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "PocketPilot",
+    "slug": "pocketpilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1f3c"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pocketpilot.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1f3c"
+      },
+      "package": "com.pocketpilot.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

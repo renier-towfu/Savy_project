@@ -1,0 +1,15 @@
+# PocketPilot Backend — Python Requirements
+# Standard library only — no external dependencies needed!
+# Python 3.9+ required
+
+# sqlite3   — built-in
+# dataclasses — built-in (3.7+)
+# uuid      — built-in
+# re        — built-in
+# pathlib   — built-in
+# datetime  — built-in
+# enum      — built-in
+# typing    — built-in
+
+# If you want to run the HTTP bridge server (optional):
+# flask==3.0.0
